@@ -1,0 +1,14 @@
+psutil>=5.9.0
+pyserial>=3.5
+
+# Windows：详细传感器（CPU/GPU 温度与频率、硬盘温度等），类似 MSI OSD
+PyLibreHardwareMonitor>=1.2.0
+
+# 建议安装：basic 模式 NVIDIA GPU 占用/显存/温度（NVML）
+nvidia-ml-py>=12.560.30
+
+# Windows 可选：pip install WMI — OpenHardwareMonitor WMI / ACPI 回退时需要
+
+# PyHardwareMonitor 串口发送入口：python -m pc_monitor.phm_main
+HardwareMonitor
+pythonnet
